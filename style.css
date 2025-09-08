@@ -1,0 +1,78 @@
+body {
+      font-family: Arial, sans-serif;
+       background: url("https://i.pinimg.com/1200x/0a/18/ca/0a18ca2adaf8688a5a8757389bb23d0b.jpg") no-repeat center center fixed;
+       background-size: cover;
+      display: flex;
+      justify-content:flex-end;
+      align-items:center;
+      height: 100vh;
+     
+    }
+
+    .box {
+      background: rgb(68, 200, 244);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      width: 350px;
+      text-align: center;
+      color: #fff;
+    }
+
+    h1 {
+      color:#c62a78; 
+      margin-bottom: 20px;
+    }
+
+    input[type="number"] {
+      width: 80px;
+      padding: 5px;
+      border-radius: 5px;
+      border: none;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    button {
+      background: #c62a78; 
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #c62a78;
+    }
+
+    .Conclude {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #92a692; 
+    }
+
+    .copy-btn {
+      margin-top: 10px;
+      background: #92a692; 
+      color: white;
+      border: none;
+      padding: 6px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .copy-btn:hover {
+      background: #92a692;
+    }
+  

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- external-javascript -->
+<script src="index.js"></script>
+
+  <div class="box">
+    <h1>Password Manager</h1>
+    <label><input type="number" id="length" value="8" min="4" max="20"> Length Of Password:</label>
+
+    <label><input type="checkbox" id="uppercase" checked> Include Uppercase</label>
+    <label><input type="checkbox" id="lowercase" checked> Include Lowercase</label>
+    <label><input type="checkbox" id="numbers" checked> Include Numbers</label>
+    <label><input type="checkbox" id="symbols" checked> Include Symbols</label>
+
+    <button onclick="generatePassword()">Generate Password</button>
+
+    <div class="Conclude" id="Conclude"></div>
+    <button class="copy-btn" onclick="copyPassword()">Copy</button>
+  </div>
